@@ -4,7 +4,7 @@
 
 ![Visitors](https://komarev.com/ghpvc/?username=dguarisma&color=0d3d6e&style=flat-square&label=visitors)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-David%20Guarisma-0077B5?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/dguarisma)
-[![Portafolio](https://img.shields.io/badge/Portafolio-dguarisma.dev-000?style=flat-square&logo=vercel)](https://v0-david-guarisma.vercel.app/)
+[![Portafolio](https://img.shields.io/badge/Portafolio-dguarisma.dev-000?style=flat-square&logo=vercel)](davidguarisma.com)
 [![Superfüds](https://img.shields.io/badge/Superfüds-CTO-f5a623?style=flat-square)](https://superfuds.com)
 [![Colombia](https://img.shields.io/badge/Bogotá-Colombia-003087?style=flat-square)](https://github.com/dguarisma)
 
